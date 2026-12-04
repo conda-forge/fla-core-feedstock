@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.6.0"
+  version: "0.6.1"
 
 package:
   name: fla-core
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/f/fla-core/fla_core-${{ version }}.tar.gz
-  sha256: cdd5b7ff6d5c0e5c08fde73f2624d76e0b506f8684af4e316bc7f2d8bfd9a623
+  sha256: 48cf4c8ff42242d18042828170cda272738f79e5f732955a509bdd4d59c712b5
 
 build:
   number: 0
